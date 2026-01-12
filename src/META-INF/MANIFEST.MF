@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Created-By: Maven JAR Plugin 3.4.2
+Build-Jdk-Spec: 21
+Implementation-Title: AccessLogParser
+Implementation-Version: 0.0.1-SNAPSHOT
+Main-Class: Main
+Start-Class: org.course.accesslogparser.AccessLogParserApplication
+
+
